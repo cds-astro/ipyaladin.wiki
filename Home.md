@@ -1,1 +1,2 @@
-Welcome to the ipyaladin wiki!
+[Features wishlist](Features-wishlist)
+
